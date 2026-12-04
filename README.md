@@ -2,7 +2,7 @@
 
 Explore how a numerical integrator changes a harmonic oscillator's orbit and energy. 用同一个弹簧振子比较三种积分器，观察相图、能量漂移和步长减半后的误差。
 
-[Open the interactive experiment](https://damienharry.github.io/study-session-ledger/phase-loom/).
+[Open the interactive experiment](https://damienharry.github.io/phase-loom/).
 
 ## Try it
 
